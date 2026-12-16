@@ -1,0 +1,55 @@
+/* Homepage and contact map refinements, separate from the original stylesheet. */
+.contact-grid.home-visit-card {
+  background: #fff;
+  padding: 30px;
+  border: 1px solid #e2ece7;
+  border-radius: 16px;
+  box-shadow: 0 8px 35px rgba(0,65,45,.07);
+  gap: 35px;
+  align-items: center;
+}
+.home-visit-info { padding: 10px; min-width: 0; }
+.home-visit-info h2 { font-size: clamp(23px,2.3vw,30px); line-height: 1.3; color: var(--blue); }
+.home-visit-card .home-visit-info > p { margin: 12px 0 22px; line-height: 1.7; }
+.home-visit-map {
+  position: relative;
+  height: 340px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2ece7;
+  box-shadow: 0 4px 18px rgba(0,65,45,.06);
+  background: #e8f2eb;
+}
+.home-visit-map iframe,.contact-map-panel .map-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.home-visit-map .map-direction {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.12);
+}
+.map-area-note { display: block; margin-top: 8px; }
+.contact-right .contact-map-panel {
+  background: #fff;
+  border: 1px solid #e2ece7;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,65,45,.07);
+}
+.contact-map-panel .map-title { padding: 20px; }
+.contact-map-panel .map-frame { height: 340px; width: 100%; }
+.contact-map-panel .map-bottom { padding: 16px 20px; }
+.contact-map-panel .map-bottom .btn { width: 100%; justify-content: center; }
+.contact-page-layout .contact-card,.contact-page-layout .request-form {
+  box-shadow: 0 8px 30px rgba(0,65,45,.06);
+  border-radius: 14px;
+}
+@media (max-width: 768px) {
+  .contact-grid.home-visit-card { grid-template-columns: 1fr; padding: 18px; gap: 22px; border-radius: 12px; }
+  .home-visit-info { padding: 0; }
+  .home-visit-map,.contact-map-panel .map-frame { height: 280px; }
+}

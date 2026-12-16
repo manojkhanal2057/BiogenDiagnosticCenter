@@ -1,0 +1,3 @@
+# Presentation preview — unblock indexing only after client approval.
+User-agent: *
+Disallow: /
